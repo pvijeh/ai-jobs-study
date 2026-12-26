@@ -1,0 +1,194 @@
+{
+  "indeed_aggregate": {
+    "latest_date": "2026-12-04",
+    "feb2020": 100.0,
+    "may2022": 160.3,
+    "nov2022": 146.7,
+    "latest": 107.1,
+    "pct_vs_nov2022": -26.9
+  },
+  "indeed_sectors_latest_date": "2026-12-04",
+  "indeed_bottom_6": [
+    {
+      "sector": "Data & Analytics",
+      "may2022": 198.6,
+      "nov2022": 137.6,
+      "nov2024": 68.0,
+      "latest": 62.3,
+      "pre_chatgpt_pct": -30.7,
+      "post_chatgpt_pct": -54.7,
+      "last_2y_pct": -8.4
+    },
+    {
+      "sector": "Media & Communications",
+      "may2022": 163.9,
+      "nov2022": 124.2,
+      "nov2024": 72.6,
+      "latest": 66.4,
+      "pre_chatgpt_pct": -24.2,
+      "post_chatgpt_pct": -46.6,
+      "last_2y_pct": -8.6
+    },
+    {
+      "sector": "IT Infrastructure, Operations & Support",
+      "may2022": 156.6,
+      "nov2022": 131.4,
+      "nov2024": 74.3,
+      "latest": 72.7,
+      "pre_chatgpt_pct": -16.1,
+      "post_chatgpt_pct": -44.6,
+      "last_2y_pct": -2.1
+    },
+    {
+      "sector": "IT Systems & Solutions",
+      "may2022": 195.4,
+      "nov2022": 133.6,
+      "nov2024": 80.5,
+      "latest": 79.0,
+      "pre_chatgpt_pct": -31.6,
+      "post_chatgpt_pct": -40.8,
+      "last_2y_pct": -1.8
+    },
+    {
+      "sector": "Marketing",
+      "may2022": 174.7,
+      "nov2022": 122.2,
+      "nov2024": 78.2,
+      "latest": 79.8,
+      "pre_chatgpt_pct": -30.1,
+      "post_chatgpt_pct": -34.7,
+      "last_2y_pct": 2.1
+    },
+    {
+      "sector": "Software Development",
+      "may2022": 223.5,
+      "nov2022": 142.5,
+      "nov2024": 67.3,
+      "latest": 82.0,
+      "pre_chatgpt_pct": -36.2,
+      "post_chatgpt_pct": -42.5,
+      "last_2y_pct": 21.7
+    }
+  ],
+  "indeed_top_6": [
+    {
+      "sector": "Physicians & Surgeons",
+      "may2022": 173.1,
+      "nov2022": 186.1,
+      "nov2024": 185.7,
+      "latest": 199.5,
+      "pre_chatgpt_pct": 7.5,
+      "post_chatgpt_pct": 7.2,
+      "last_2y_pct": 7.4
+    },
+    {
+      "sector": "Therapy",
+      "may2022": 168.7,
+      "nov2022": 183.5,
+      "nov2024": 183.0,
+      "latest": 197.6,
+      "pre_chatgpt_pct": 8.8,
+      "post_chatgpt_pct": 7.7,
+      "last_2y_pct": 8.0
+    },
+    {
+      "sector": "Mechanical Engineering",
+      "may2022": 183.5,
+      "nov2022": 177.7,
+      "nov2024": 121.8,
+      "latest": 178.2,
+      "pre_chatgpt_pct": -3.2,
+      "post_chatgpt_pct": 0.3,
+      "last_2y_pct": 46.3
+    },
+    {
+      "sector": "Personal Care & Home Health",
+      "may2022": 178.2,
+      "nov2022": 182.7,
+      "nov2024": 154.5,
+      "latest": 164.6,
+      "pre_chatgpt_pct": 2.5,
+      "post_chatgpt_pct": -9.9,
+      "last_2y_pct": 6.5
+    },
+    {
+      "sector": "Electrical Engineering",
+      "may2022": 178.8,
+      "nov2022": 176.0,
+      "nov2024": 119.0,
+      "latest": 163.2,
+      "pre_chatgpt_pct": -1.6,
+      "post_chatgpt_pct": -7.3,
+      "last_2y_pct": 37.1
+    },
+    {
+      "sector": "Civil Engineering",
+      "may2022": 180.7,
+      "nov2022": 202.2,
+      "nov2024": 176.2,
+      "latest": 159.2,
+      "pre_chatgpt_pct": 11.9,
+      "post_chatgpt_pct": -21.3,
+      "last_2y_pct": -9.6
+    }
+  ],
+  "revelio_national": {
+    "emp_nov2022": 155176229,
+    "emp_nov2026": 158779715,
+    "emp_diff": 3603486,
+    "emp_pct": 2.32,
+    "hiring_rate_nov2022_pct": 29.1,
+    "hiring_rate_nov2026_pct": 20.2,
+    "attrition_rate_nov2022_pct": 26.8,
+    "attrition_rate_nov2026_pct": 19.9
+  },
+  "anthropic_x_revelio": {
+    "n_soc_groups": 22,
+    "corr_emp_pearson": 0.204,
+    "corr_emp_spearman": 0.466,
+    "corr_post_pearson": -0.198,
+    "corr_sal_spearman": 0.645,
+    "top6_emp_diff": 1309625,
+    "top6_emp_pct": 2.5,
+    "top6_post_pct": -30.92,
+    "top6_mean_sal_pct": 32.63,
+    "bot6_emp_diff": -144184,
+    "bot6_emp_pct": -0.4,
+    "bot6_post_pct": -27.58,
+    "bot6_mean_sal_pct": 10.66
+  },
+  "warn_jan_nov_notified": {
+    "2021": 178777,
+    "2022": 202680,
+    "2023": 372016,
+    "2024": 334860,
+    "2025": 395989,
+    "2026": 329119
+  },
+  "warn_2026_vs_2025_pct": -16.9,
+  "nyfed": {
+    "latest_date": "2026-09-01",
+    "nov2022_recent_grads": 4.04,
+    "nov2022_all_workers": 3.44,
+    "nov2022_gap_pp": 0.6,
+    "peak_date": "2025-10-01",
+    "peak_recent_grads": 5.89,
+    "latest_recent_grads": 5.23,
+    "latest_all_workers": 3.97,
+    "latest_gap_pp": 1.25
+  },
+  "ai_layoffs_register": {
+    "total_cuts": 397,
+    "total_counted_roles": 109361,
+    "explicit_counted_cuts": 13,
+    "explicit_counted_roles": 4569,
+    "mixed_counted_cuts": 104,
+    "mixed_counted_roles": 104792,
+    "by_year_roles": {
+      "2023": 5798,
+      "2024": 10786,
+      "2025": 14314,
+      "2026": 78463
+    }
+  }
+}
